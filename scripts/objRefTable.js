@@ -40,6 +40,8 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Text.Acts.TypewriterText,
 		C3.Plugins.Browser.Exps.QueryParam,
 		C3.Plugins.System.Cnds.IsPreview,
+		C3.Plugins.Button.Acts.SetVisible,
+		C3.Plugins.Button.Cnds.IsVisible,
 		C3.JavaScriptInEvents.等待_Event6_Act1
 	];
 };
